@@ -37,7 +37,19 @@ class _AddCategoryScreenState extends State<AddCategoryScreen> {
       appBar: AppBar(title: Text('Добавить категорию')),
       body: Padding(
         padding: EdgeInsets.all(16.0),
-        child: Column((
+        child: Column(
+          children: [
+            TextField(
+              controller: _nameController,
+              decoration: InputDecoration(
+                labelText: 'Название категории',
+                border: OutlineInputBorder(),
+              ),
+            ),
+            SizedBox(height: 16),
+            TextField(
+              controller: _descriptionController,
+              decoration: InputDecoration(
                 labelText: 'Описание',
                 border: OutlineInputBorder(),
               ),
