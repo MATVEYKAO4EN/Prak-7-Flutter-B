@@ -39,6 +39,9 @@ class _AddCategoryScreenState extends State<AddCategoryScreen> {
         padding: EdgeInsets.all(16.0),
         child: Column(
           children: [
+            TextField(
+              controller: _nameController,
+              decoration: InputDecoration(
                 labelText: 'Название категории',
                 border: OutlineInputBorder(),
               ),
